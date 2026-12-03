@@ -17,13 +17,16 @@ function alterarModo(modo) {
     texto =
       "Desenvolvimento: experimente e teste alterações antes de publicar.";
     botaoSelecionado = botaoDesenvolvimento;
+    imagem.src = "img/desenvolvimento.svg"
 
   } else {
     texto = "Produção: disponibilize a versão aprovada para os usuários.";
     botaoSelecionado = botaoProducao;
+    imagem.src = "img/producao.svg"
 
 
   }
+
 
 
 
