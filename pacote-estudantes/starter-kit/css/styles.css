@@ -145,6 +145,7 @@ textarea:focus-visible {
 }
 
 .cartoes {
+  margin: auto;
   display: flex;
   flex-wrap: wrap;
   /* A COMPLETAR: organização, alinhamento e espaçamento conforme o enunciado. */
